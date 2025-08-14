@@ -7,7 +7,7 @@ Labran  A253 työasemat ovat **Lenovo XXX**-sarjan tietokoneita.
 | Komponentti | Arvo | 
 |---|---|
 Prosessori | AMD Ryzen 7 PRO 8700GE W
-Keskusmuisti | ?
+Keskusmuisti | 32 GB
 Levy 1|
 Näytönohjain | Radeon 780M Graphics  (3.65 GHz)
 Verkkokortti | ?
