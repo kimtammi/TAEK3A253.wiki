@@ -1,5 +1,5 @@
 # Käyttöjärjestelmä
-Perus käyttöjärjestelmä on **Windows 11 Enterprize** koontikäännös `XXXXX` 
+Perus käyttöjärjestelmä on **Windows 11 Enterprize** 24H2 koontikäännös `26100.4946` 
 
 # Apuohjelmat
 
