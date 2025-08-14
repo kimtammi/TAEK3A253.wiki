@@ -23,5 +23,5 @@ Lisäksi opettajan työasemaan asennetaan Windows-palvelimen etäpääkäyttöty
 
 ```powershell
 $Tiedosto = C:\User\adm\documents\settings.cfg
-$Riedosto | Out-Gridview
+$Tiedosto | Out-Gridview
 ```
