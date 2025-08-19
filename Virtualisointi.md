@@ -24,3 +24,5 @@ Avaa `Control Panel` ja sieltä `User Accounts`
 Paina `Manage user Accounts`, siirry `Advanced` -välilehedele ja paina `Advanced` nappulaa. Avautuvasta ikkunasta valitaan `hyper-v Mangers`-ryhmä:
 
 <img width="921" height="549" alt="image" src="https://github.com/user-attachments/assets/c3a8d0d7-1927-4179-8ca3-5ccfdd493949" />
+
+Ryhmän avaamisen jälkeen painetaan `Add...`-painiketta ja lisätään toimialueeseen (Location starasoft.intra) `Domain users`ryhmä. Lisäksi lisätään paikallisessa asenuksessa käytetty tunnus ryhmään. 
