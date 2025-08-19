@@ -10,8 +10,8 @@ Prosessori | AMD Ryzen 7 PRO 8700GE W
 Keskusmuisti | 32 GB
 Levy 1|
 Näytönohjain | Radeon 780M Graphics  (3.65 GHz)
-Verkkokortti | ?
-Äänikortti | ?
+Verkkokortti | Realtek PCle GbE ajuri:rt640x64.sys
+Äänikortti | AMD High Definition / Realtek Audio
 
 ## Koneiden nimet ja osoitteet
 
