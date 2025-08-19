@@ -25,7 +25,7 @@ Asennusmediat ja harjoitusten materiaalit löytyvät verkkoyhteydeltä `m`, jonk
 
 Lisäksi opettajan työasemaan asennetaan Windows-palvelimen etäpääkäyttötyökalut.
 
-```powershell
+```python
 $Tiedosto = C:\User\adm\documents\settings.cfg
 $Tiedosto | Out-Gridview
 ```
