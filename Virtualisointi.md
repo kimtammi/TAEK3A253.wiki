@@ -4,4 +4,4 @@ Työasemiin asennettiin virtualisointia varten Mikrosoft hyper -V ja VMWare Work
 
 ## Hyper -v
 
-Hyper -V otettiin 
+Hyper -V otettiin käyttöön lisäämällä siihen liittyvät Windows ominaisuudet (feature) ohjauspaneelin avulla `Control Panel - Programs and Features`
