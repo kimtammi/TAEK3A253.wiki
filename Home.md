@@ -19,4 +19,5 @@ Koneet nimeltään seuraavalla tavalla: `WSEK3A253-00` , jossa kaksi viimeistä 
 
 | Koneen nimi | MAC-osoite | IP-osoite |
 |---|---|---|
-WSEK3A253-00 |?|?
+WSEK3A253-00 |C8-53-09-35-AD-DA| 192.168.253.216
+WSEK3A253-09 |C8-53-09-45-41-40| 192.168.253.202
