@@ -19,6 +19,10 @@ Perus käyttöjärjestelmä on **Windows 11 Enterprize** 24H2 koontikäännös `
 * Visual Studio Code
 * Github Desktop
 
+# Verkko-resurssit
+
+Asennusmediat ja harjoitusten materiaalit löytyvät verkkoyhteydeltä `m`, jonka UNC-polku on `\\DC2\image`
+
 Lisäksi opettajan työasemaan asennetaan Windows-palvelimen etäpääkäyttötyökalut.
 
 ```powershell
